@@ -422,6 +422,15 @@ const PODCAST_HISTORY = [
     "duration_min": 19.06,
     "video_file": "podcast_ep47_20261129_081611.mp4",
     "platform": "YouTube"
+  },
+  {
+    "episode": 48,
+    "topic": "Le Chant Subtil des Choses Oubliées : Réveiller la Poésie du Quotidien",
+    "date": "2026-11-30T09:34:57.198292",
+    "duration_sec": 970.08,
+    "duration_min": 16.17,
+    "video_file": "podcast_ep48_20261130_092335.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
