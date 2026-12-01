@@ -430,5 +430,14 @@
     "duration_min": 16.17,
     "video_file": "podcast_ep48_20261130_092335.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 49,
+    "topic": "Le Refuge Intime des Sons Familiers : Composer sa Bulle de Sérénité",
+    "date": "2026-12-01T17:14:02.751836",
+    "duration_sec": 991.13,
+    "duration_min": 16.52,
+    "video_file": "podcast_ep49_20261201_165805.mp4",
+    "platform": "YouTube"
   }
 ]
