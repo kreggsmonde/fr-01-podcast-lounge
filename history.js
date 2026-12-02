@@ -440,6 +440,15 @@ const PODCAST_HISTORY = [
     "duration_min": 16.52,
     "video_file": "podcast_ep49_20261201_165805.mp4",
     "platform": "YouTube"
+  },
+  {
+    "episode": 50,
+    "topic": "Le Murmure des Soupirs : Accueillir la Douce Fatigue du Jour",
+    "date": "2026-12-02T22:35:18.039629",
+    "duration_sec": 970.61,
+    "duration_min": 16.18,
+    "video_file": "podcast_ep50_20261202_222035.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
