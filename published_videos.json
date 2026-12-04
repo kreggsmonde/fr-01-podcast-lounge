@@ -448,5 +448,14 @@
     "duration_min": 16.18,
     "video_file": "podcast_ep50_20261202_222035.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 51,
+    "topic": "How to Stop Translating in Your Head",
+    "date": "2026-12-04T01:52:04.452387",
+    "duration_sec": 1247.42,
+    "duration_min": 20.79,
+    "video_file": "podcast_ep51_20261204_014100.mp4",
+    "platform": "None"
   }
 ]
