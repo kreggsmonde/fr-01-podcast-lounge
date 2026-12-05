@@ -457,5 +457,14 @@
     "duration_min": 20.79,
     "video_file": "podcast_ep51_20261204_014100.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 52,
+    "topic": "L'Écho du Silence Retrouvé : Laisser Résonner la Paix Après le Bruit",
+    "date": "2026-12-05T08:59:17.062416",
+    "duration_sec": 1039.75,
+    "duration_min": 17.33,
+    "video_file": "podcast_ep52_20261205_084358.mp4",
+    "platform": "None"
   }
 ]
