@@ -467,6 +467,15 @@ const PODCAST_HISTORY = [
     "duration_min": 17.33,
     "video_file": "podcast_ep52_20261205_084358.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 53,
+    "topic": "La Douce Alchimie des Gestes Simples : Transformer le Quotidien par l'Attention",
+    "date": "2026-12-06T08:39:55.702735",
+    "duration_sec": 962.13,
+    "duration_min": 16.04,
+    "video_file": "podcast_ep53_20261206_082959.mp4",
+    "platform": "YouTube"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
