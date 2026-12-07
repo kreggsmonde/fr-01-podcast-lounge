@@ -476,6 +476,15 @@ const PODCAST_HISTORY = [
     "duration_min": 16.04,
     "video_file": "podcast_ep53_20261206_082959.mp4",
     "platform": "YouTube"
+  },
+  {
+    "episode": 54,
+    "topic": "Le Fil Invisible des Connexions : Ressentir l'Appartenance dans la Douceur du Monde",
+    "date": "2026-12-07T09:34:54.861240",
+    "duration_sec": 1030.51,
+    "duration_min": 17.18,
+    "video_file": "podcast_ep54_20261207_092252.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
