@@ -484,5 +484,14 @@
     "duration_min": 17.18,
     "video_file": "podcast_ep54_20261207_092252.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 55,
+    "topic": "Le Lait Chaud des Souvenirs : Réconfort et Douceur dans la Mélancolie Amicale",
+    "date": "2026-12-08T11:50:06.199174",
+    "duration_sec": 995.23,
+    "duration_min": 16.59,
+    "video_file": "podcast_ep55_20261208_113455.mp4",
+    "platform": "YouTube"
   }
 ]
