@@ -494,6 +494,15 @@ const PODCAST_HISTORY = [
     "duration_min": 16.59,
     "video_file": "podcast_ep55_20261208_113455.mp4",
     "platform": "YouTube"
+  },
+  {
+    "episode": 56,
+    "topic": "La Sérénité par les Petits Pas : Cultiver la Joie dans la Progression Lente",
+    "date": "2026-12-09T12:31:55.226069",
+    "duration_sec": 904.89,
+    "duration_min": 15.08,
+    "video_file": "podcast_ep56_20261209_121733.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
