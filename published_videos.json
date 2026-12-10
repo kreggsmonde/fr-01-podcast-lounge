@@ -502,5 +502,14 @@
     "duration_min": 15.08,
     "video_file": "podcast_ep56_20261209_121733.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 57,
+    "topic": "Le Jardin Secret de l'Âme : Cultiver la Paix Intérieure au Fil des Saisons Intérieures",
+    "date": "2026-12-10T15:13:06.058811",
+    "duration_sec": 1016.5,
+    "duration_min": 16.94,
+    "video_file": "podcast_ep57_20261210_145957.mp4",
+    "platform": "YouTube"
   }
 ]
