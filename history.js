@@ -512,6 +512,15 @@ const PODCAST_HISTORY = [
     "duration_min": 16.94,
     "video_file": "podcast_ep57_20261210_145957.mp4",
     "platform": "YouTube"
+  },
+  {
+    "episode": 58,
+    "topic": "Le Fil d'Or des Instants Présents : Tisser la Joie dans le Quotidien",
+    "date": "2026-12-11T16:17:10.327341",
+    "duration_sec": 999.02,
+    "duration_min": 16.65,
+    "video_file": "podcast_ep58_20261211_160044.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
