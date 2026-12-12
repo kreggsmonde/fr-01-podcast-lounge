@@ -520,5 +520,14 @@
     "duration_min": 16.65,
     "video_file": "podcast_ep58_20261211_160044.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 59,
+    "topic": "Le Chant Silencieux des Pas : Cultiver la Présence à Chaque Mouvement",
+    "date": "2026-12-12T15:30:39.453351",
+    "duration_sec": 995.11,
+    "duration_min": 16.59,
+    "video_file": "podcast_ep59_20261212_151823.mp4",
+    "platform": "None"
   }
 ]
