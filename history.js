@@ -539,6 +539,15 @@ const PODCAST_HISTORY = [
     "duration_min": 17.26,
     "video_file": "podcast_ep60_20261214_151241.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 61,
+    "topic": "Le Chant des Choses Endormies : Réveiller la Beauté dans le Lentissement",
+    "date": "2026-12-15T20:17:00.416335",
+    "duration_sec": 1063.49,
+    "duration_min": 17.72,
+    "video_file": "podcast_ep61_20261215_195842.mp4",
+    "platform": "YouTube"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
