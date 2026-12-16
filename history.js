@@ -548,6 +548,15 @@ const PODCAST_HISTORY = [
     "duration_min": 17.72,
     "video_file": "podcast_ep61_20261215_195842.mp4",
     "platform": "YouTube"
+  },
+  {
+    "episode": 62,
+    "topic": "Le Souffle Léger des Nuages : Accueillir le Changement avec Douceur",
+    "date": "2026-12-16T12:17:50.105701",
+    "duration_sec": 1063.17,
+    "duration_min": 17.72,
+    "video_file": "podcast_ep62_20261216_120212.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
