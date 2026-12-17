@@ -556,5 +556,14 @@
     "duration_min": 17.72,
     "video_file": "podcast_ep62_20261216_120212.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 63,
+    "topic": "Le Reflet Paisible des Lacs Intérieurs : Cultiver la Clarté en Accueillant le Lâcher-prise",
+    "date": "2026-12-17T07:03:57.737287",
+    "duration_sec": 995.9,
+    "duration_min": 16.6,
+    "video_file": "podcast_ep63_20261217_065047.mp4",
+    "platform": "YouTube"
   }
 ]
