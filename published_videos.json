@@ -565,5 +565,14 @@
     "duration_min": 16.6,
     "video_file": "podcast_ep63_20261217_065047.mp4",
     "platform": "YouTube"
+  },
+  {
+    "episode": 64,
+    "topic": "Le Voile Délicat des Rêveries : Nourrir son Monde Intérieur par la Lenteur Créative",
+    "date": "2026-12-18T06:21:33.393883",
+    "duration_sec": 1018.77,
+    "duration_min": 16.98,
+    "video_file": "podcast_ep64_20261218_060923.mp4",
+    "platform": "None"
   }
 ]
