@@ -575,6 +575,15 @@ const PODCAST_HISTORY = [
     "duration_min": 16.98,
     "video_file": "podcast_ep64_20261218_060923.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 65,
+    "topic": "L'Écoute Silencieuse des Choses : Découvrir le Monde par la Réception Douce",
+    "date": "2026-12-19T06:06:40.845455",
+    "duration_sec": 971.5,
+    "duration_min": 16.19,
+    "video_file": "podcast_ep65_20261219_055336.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
