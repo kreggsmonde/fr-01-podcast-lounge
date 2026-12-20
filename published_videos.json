@@ -583,5 +583,14 @@
     "duration_min": 16.19,
     "video_file": "podcast_ep65_20261219_055336.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 66,
+    "topic": "Finding Solace in Solitude",
+    "date": "2026-12-20T06:05:05.686793",
+    "duration_sec": 1255.2,
+    "duration_min": 20.92,
+    "video_file": "podcast_ep66_20261220_055203.mp4",
+    "platform": "YouTube"
   }
 ]
