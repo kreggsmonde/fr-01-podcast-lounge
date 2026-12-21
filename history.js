@@ -593,6 +593,15 @@ const PODCAST_HISTORY = [
     "duration_min": 20.92,
     "video_file": "podcast_ep66_20261220_055203.mp4",
     "platform": "YouTube"
+  },
+  {
+    "episode": 67,
+    "topic": "The Language of Kindness",
+    "date": "2026-12-21T06:58:43.491910",
+    "duration_sec": 1254.53,
+    "duration_min": 20.91,
+    "video_file": "podcast_ep67_20261221_064700.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
