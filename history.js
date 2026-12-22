@@ -602,6 +602,15 @@ const PODCAST_HISTORY = [
     "duration_min": 20.91,
     "video_file": "podcast_ep67_20261221_064700.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 68,
+    "topic": "Le Murmure des Pages Blanches : Accueillir l'Inconnu avec Sérénité",
+    "date": "2026-12-22T07:29:17.431188",
+    "duration_sec": 1048.8,
+    "duration_min": 17.48,
+    "video_file": "podcast_ep68_20261222_071605.mp4",
+    "platform": "YouTube"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
