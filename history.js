@@ -611,6 +611,15 @@ const PODCAST_HISTORY = [
     "duration_min": 17.48,
     "video_file": "podcast_ep68_20261222_071605.mp4",
     "platform": "YouTube"
+  },
+  {
+    "episode": 69,
+    "topic": "Le Jardin Intime des Sens : Cultiver la Présence par la Lenteur Épicurienne",
+    "date": "2026-12-23T07:06:54.356533",
+    "duration_sec": 1080.24,
+    "duration_min": 18.0,
+    "video_file": "podcast_ep69_20261223_065114.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
