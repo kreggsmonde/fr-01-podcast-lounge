@@ -629,6 +629,15 @@ const PODCAST_HISTORY = [
     "duration_min": 17.4,
     "video_file": "podcast_ep70_20261224_065914.mp4",
     "platform": "YouTube"
+  },
+  {
+    "episode": 71,
+    "topic": "Le Miroir Intime des Émotions : Naviguer la Complexité avec Douceur et Clarté",
+    "date": "2026-12-25T07:33:15.123751",
+    "duration_sec": 1075.61,
+    "duration_min": 17.93,
+    "video_file": "podcast_ep71_20261225_072008.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
