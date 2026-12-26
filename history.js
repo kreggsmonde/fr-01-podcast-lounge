@@ -638,6 +638,15 @@ const PODCAST_HISTORY = [
     "duration_min": 17.93,
     "video_file": "podcast_ep71_20261225_072008.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 72,
+    "topic": "Le Fil d'Argent des Pensées Errantes : Accueillir le Lâcher-prise avec Douceur",
+    "date": "2026-12-26T07:09:02.343265",
+    "duration_sec": 971.01,
+    "duration_min": 16.18,
+    "video_file": "podcast_ep72_20261226_065649.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
