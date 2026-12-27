@@ -647,6 +647,15 @@ const PODCAST_HISTORY = [
     "duration_min": 16.18,
     "video_file": "podcast_ep72_20261226_065649.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 73,
+    "topic": "La Mélodie Douce de l'Intention : Guider sa Journée avec Sérénité",
+    "date": "2026-12-27T07:00:56.885629",
+    "duration_sec": 978.0,
+    "duration_min": 16.3,
+    "video_file": "podcast_ep73_20261227_064820.mp4",
+    "platform": "YouTube"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
