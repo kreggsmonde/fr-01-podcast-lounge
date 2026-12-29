@@ -665,6 +665,15 @@ const PODCAST_HISTORY = [
     "duration_min": 16.5,
     "video_file": "podcast_ep74_20261228_074023.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 75,
+    "topic": "L'Ancre Douce du Moment Présent : Cultiver sa Stabilité Intérieure face aux Courants de la Vie",
+    "date": "2026-12-29T08:09:57.553897",
+    "duration_sec": 1114.39,
+    "duration_min": 18.57,
+    "video_file": "podcast_ep75_20261229_075207.mp4",
+    "platform": "YouTube"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
