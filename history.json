@@ -673,5 +673,14 @@
     "duration_min": 18.57,
     "video_file": "podcast_ep75_20261229_075207.mp4",
     "platform": "YouTube"
+  },
+  {
+    "episode": 76,
+    "topic": "Le Rituel Doux du Matin : Éveiller son Jour avec Gratitude et Lenteur",
+    "date": "2026-12-30T07:50:29.879107",
+    "duration_sec": 1052.35,
+    "duration_min": 17.54,
+    "video_file": "podcast_ep76_20261230_073442.mp4",
+    "platform": "None"
   }
 ]
