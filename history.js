@@ -683,6 +683,15 @@ const PODCAST_HISTORY = [
     "duration_min": 17.54,
     "video_file": "podcast_ep76_20261230_073442.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 77,
+    "topic": "Le Fil d'Eau des Pensées : Laisser les Idées S'écouler avec Douceur",
+    "date": "2026-12-31T07:51:53.003390",
+    "duration_sec": 1153.63,
+    "duration_min": 19.23,
+    "video_file": "podcast_ep77_20261231_073928.mp4",
+    "platform": "YouTube"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
