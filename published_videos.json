@@ -691,5 +691,14 @@
     "duration_min": 19.23,
     "video_file": "podcast_ep77_20261231_073928.mp4",
     "platform": "YouTube"
+  },
+  {
+    "episode": 78,
+    "topic": "Le Voile Léger des Absences Bienveillantes : Trouver la Paix dans le Vide Créé",
+    "date": "2027-01-01T08:04:36.201064",
+    "duration_sec": 1184.33,
+    "duration_min": 19.74,
+    "video_file": "podcast_ep78_20270101_075100.mp4",
+    "platform": "None"
   }
 ]
