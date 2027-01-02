@@ -701,6 +701,15 @@ const PODCAST_HISTORY = [
     "duration_min": 19.74,
     "video_file": "podcast_ep78_20270101_075100.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 79,
+    "topic": "Le Souffle des Racines : Retrouver sa Force Tranquille dans l'Ancrage du Présent",
+    "date": "2027-01-02T07:39:48.443789",
+    "duration_sec": 1176.34,
+    "duration_min": 19.61,
+    "video_file": "podcast_ep79_20270102_072725.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
